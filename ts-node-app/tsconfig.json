@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    /* Basic Setup */
+    "target": "ES2020",               // Modern JavaScript features
+    "module": "CommonJS",             // Node.js uses CommonJS modules
+    "rootDir": "./src",               // Where your TS code lives
+    "outDir": "./dist",               // Where compiled JS goes
+    "types": ["node"],                // Node.js type definitions
+    
+    /* Strict Type-Checking */
+    "strict": true,                   // Enables all strict checks
+    "noImplicitAny": true,            // Prevent implicit 'any' types
+    "strictNullChecks": true,         // Better null/undefined handling
+    
+    /* Module Resolution */
+    "esModuleInterop": true,          // Better CommonJS/ES module compatibility
+    "moduleResolution": "node",       // Node.js-style module resolution
+    
+    /* Source Maps (Debugging) */
+    "sourceMap": true,                // Generate source maps
+    
+    /* Performance */
+    "skipLibCheck": true,             // Skip library checks (faster builds)
+    
+    /* Code Quality */
+    "forceConsistentCasingInFileNames": true  // Prevent case-sensitivity bugs
+  },
+  "include": ["src//*"],            // Files to compile
+  "exclude": ["node_modules"]         // Files to ignore
+}
